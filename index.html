@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Troublemaker 😏</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Splash -->
+  <div class="splash" id="splash">
+    <div class="splash-content">
+      <div class="gift">🎂</div>
+      <h1>Happy Birthday, <span class="name">Renlie Mae C. Oracion</span></h1>
+      <p class="splash-sub">Warning: contains teasing. Proceed with caution. 😏</p>
+      <button class="begin-btn" id="beginBtn">Open at your own risk 💌</button>
+      <p class="splash-hint">(sound on 🔊 — it's a bop)</p>
+    </div>
+  </div>
+
+  <!-- Main -->
+  <div class="main-content" id="mainContent">
+    <div class="hearts"></div>
+
+    <!-- Hero -->
+    <header class="hero">
+      <h1>Happy Birthday, <span class="name">Renlie Mae C. Oracion</span>! 🎂</h1>
+      <p class="subtitle">Officially one year older. guwang na HAHAHAHA😌</p>
+      <div class="scroll-hint">↓ scroll for the roast ↓</div>
+    </header>
+
+    <!-- Certified facts (the teasing) -->
+    <section class="roast-section">
+      <h2>📜 Official Birthday Certificate</h2>
+      <div class="certificate">
+        <p>This certifies that <strong>Renlie Mae C. Oracion</strong> is hereby:</p>
+        <ul class="facts">
+          <li>✅ Officially <strong>one year older</strong> (pero badlongon ra japon di japon ni mo too sultian HAHAHAHA just kidding)</li>
+          <li>✅ Still <strong>the slowest texter</strong> known to mankind (we've made peace with it)</li>
+          <li>✅ <strong>Certified</strong> to overthink a simple "hey" for 45 minutes</li>
+          <li>✅ Holder of the world record for <strong>saying "I'm fine"</strong> while clearly not fine</li>
+          <li>✅ Undefeated champion of <strong>cuteness</strong> samot nag naka red na siya super stunning.</li>
+          <li>✅ Has <strong>never once</strong> admitted she was wrong (legend says she's still thinking about it)</li>
+        </ul>
+        <p class="cert-footer">Pasayloa rako karon ra bitaw. 💕</p>
+      </div>
+    </section>
+
+    <!-- Genuine compliments -->
+    <section class="compliments-section">
+      <h2>Okay, But For Real Though 💐</h2>
+      <div class="compliment-grid">
+        <div class="compliment">You're pretty just the way you are.</div>
+        <div class="compliment">You're way smarter than you give yourself credit for.</div>
+        <div class="compliment">You have a heart so big and kind.</div>
+        <div class="compliment">You have a pretty smile.</div>
+      </div>
+    </section>
+
+    <!-- Photos (happy memories only) -->
+    <section class="slideshow-section">
+      <h2>YOU'RE SO PRETTY 📸</h2>
+      <div class="slideshow">
+        <div class="slides" id="slides">
+          <img src="images/photo1.jpg" alt="Memory 1" />
+          <img src="images/photo2.jpg" alt="Memory 2" />
+        </div>
+        <button class="nav prev" onclick="changeSlide(-1)">❮</button>
+        <button class="nav next" onclick="changeSlide(1)">❯</button>
+        <div class="dots" id="dots"></div>
+      </div>
+      <p class="caption-note">(Wala na nako gi apil tong mga cute picts nimo HAHAHAHA.)</p>
+    </section>
+
+    <!-- Video -->
+    <section class="videos-section">
+      <h2>PA CUTE YARN? 🎥</h2>
+      <div class="video-grid">
+        <video controls playsinline>
+          <source src="videos/video1.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <!-- Final message (the important part) -->
+    <section class="message-section">
+      <h2>One Last Thing 💌</h2>
+      <p class="message-text">
+        I know we don't talk anymore, and I'm not trying to change that or make this weird.
+        I just couldn't let your birthday pass without doing <em>something</em>.
+
+        I hope you have a great year langg. I hope you laugh more than you cry, that you find joy in the little things, and that you feel loved and appreciated every single day. You deserve it.
+
+        You deserve a good year, langg. You deserve happiness, love, and all the good things life has to offer. I hope this year brings you closer to your dreams and fills your heart with warmth.
+        Just know that even if we don't talk, I still wish you the best. Always.
+
+        Just enjoy your special day! HAPPY BIRTHDAY LANGG!🎂
+      </p>
+      <p class="no-reply-note">(No reply needed. Just smile and close the tab. That's the whole point.)</p>
+    </section>
+
+    <footer>
+      <p>Made for you langg. 💕</p>
+    </footer>
+
+    <button class="music-btn" id="musicBtn" title="Toggle music">🔊</button>
+    <audio id="bgMusic" loop preload="auto">
+      <source src="music/song.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
